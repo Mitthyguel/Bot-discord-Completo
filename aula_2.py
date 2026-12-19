@@ -51,6 +51,6 @@ async def pack(ctx):
     await ctx.send(file=discord.File(f"images/{imagem}"))
 
 
-bot.run("MTU0MTU4MTI5NjQyODM4ODQ0Mw.GvoJmr.w7NdWEyE28NwRnc5fGh7HKzaBt2eXlirFDhIVc")
+bot.run("TOKEN")
 
  
